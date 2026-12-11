@@ -8,8 +8,9 @@
   --white: #ffffff;
   --off-white: #fdfbf7;
   --darker-white: #f7f4ec;
-  --brown: #C7BFAE; 
+  --brown: #c7bfae; 
   --darker-brown: #a89f8c;
+  --grey: #e8e3d8;
   --black: #000000;
   --blue: #5899e2;
   --light-blue: #d6eaff;
@@ -210,7 +211,7 @@ footer {
 }
 
 .blueText {
-  color: var(--blue);
+  color: var(--darker-brown);
 }
 
 .redText {
@@ -259,10 +260,10 @@ main img {
 }
 
 .btnDisabled {
-  color: var(--light-blue);
+  color: var(--grey);
 }
 .btnDisabled:hover {
-  color: var(--light-blue);
+  color: var(--grey);
   cursor: auto;
   transform: scale(1);
 }
