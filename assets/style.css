@@ -6,6 +6,8 @@
 /* here we set up project specific variables - this way we can keep the style consistent across all pages and elements. You can also create variable names for specific fonts and other elements */
 :root {
   --white: #ffffff;
+  --off-white: #fdfbf7;
+  --darker-white: #f7f4ec;
   --black: #000000;
   --blue: #5899e2;
   --light-blue: #d6eaff;
@@ -23,6 +25,7 @@ body {
   padding: 0;
   margin: 0;
   font-weight: 300;
+  background-color: var(--off-white);
 }
 
 /* some of HTML elements come with element specific style, we want to remove it so we can style them ourselves */
@@ -90,7 +93,7 @@ section {
 }
 
 #bannerShadow {
-  background-color: rgba(160, 213, 240, 0.447);
+  background-color: rgba(253, 251, 247, 0.6);
   height: 100%;
 }
 
@@ -115,7 +118,7 @@ h1 {
   position: relative; 
   overflow: hidden;
   padding: 20px;
-  background-color: var(--white);
+  background-color: var(--darker-white);
   transition: all 0.3s ease-in-out; 
   color: inherit;
   text-decoration: none;
@@ -130,7 +133,7 @@ h1 {
   left: 0;
   width: 100%;
   height: 50px;
-  background: linear-gradient(to bottom, transparent, var(--white));
+  background: linear-gradient(to bottom, transparent, var(--off-white));
   pointer-events: none;
 }
 
@@ -176,7 +179,7 @@ h1 {
 /* footer */
 
 footer {
-  background-color: var(--light-blue);
+  background-color: var(--darker-white);
   margin: 0;
 }
 
