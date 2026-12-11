@@ -1,6 +1,6 @@
-# Page four
+# 
 
-## *AI scams* 
+## *Scams and AI* 
 
 With the advancement of AI so has the potential use cases, some of which have malicious purposes. One such case is AI-deepfakes, which have become an increasingly prominent issue for people to recognize and avoid. AI-deepfakes includes three primary types: false videos, cloned voices, and false pictures. Some of the most common applications of deepfake scams are fake calls from your family; fake calls or meetings from your workplace; fake videos from social media with famous people; or romance scamming with fake pictures, videos, and cloned voices ([Bondtofte, 2026](#ref-Bondtofte)).
 

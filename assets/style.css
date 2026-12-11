@@ -67,11 +67,26 @@ section {
 /* hero banner */
 
 #pageHero {
-  background-image: url("./images/oss.jpg");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
   height: 20vh;
+}
+
+#page_one #pageHero {
+  background-image: url("./images/oss.jpg");
+}
+
+#page_two #pageHero {
+  background-image: url("./images/code.jpg");
+}
+
+#page_three #pageHero {
+  background-image: url("./images/citation.jpg");
+}
+
+#page_four #pageHero {
+  background-image: url("./images/finger.jpg");
 }
 
 #bannerShadow {

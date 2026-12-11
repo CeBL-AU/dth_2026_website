@@ -1,4 +1,6 @@
-# *What are the advantages of open source software?*
+#
+
+## *What are the advantages of open source software?*
 
 In short, open source software is “code that is publicly available for people to view, modify, and share” ([Wilkins, 2021](#ref-wilkins)). Because of this, open source software has a lot of advantages. In her article, Wilkins mentions four primary benefits: control, learning, security, and community ([2021](#ref-wilkins)).
 
