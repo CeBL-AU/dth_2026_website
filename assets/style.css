@@ -11,9 +11,9 @@
   --brown: #c7bfae; 
   --darker-brown: #a89f8c;
   --grey: #e8e3d8;
-  --black: #000000;
-  --blue: #5899e2;
-  --light-blue: #d6eaff;
+  --black: #2b2827;
+  --blue: #8b9dd2;
+  --light-blue: #bac6e6;
   --green: #9de38c;
   --purple: #ceaeea;
   --red: #f22c43;
@@ -29,6 +29,7 @@ body {
   margin: 0;
   font-weight: 300;
   background-color: var(--off-white);
+  color: var(--black); 
 }
 
 /* some of HTML elements come with element specific style, we want to remove it so we can style them ourselves */
@@ -62,11 +63,11 @@ section {
 }
 
 #navBar>a:hover {
-  color: var(--green);
+  color: var(--light-blue);
   cursor: pointer;
 }
 .navLink:hover {
-  color: var(--blue);
+  color: var(--brown);
   cursor: pointer;
 }
 
@@ -211,7 +212,7 @@ footer {
 }
 
 .blueText {
-  color: var(--darker-brown);
+  color: var(--blue);
 }
 
 .redText {
