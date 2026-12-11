@@ -53,9 +53,9 @@ const moveCarousel = (e, direction) => {
         console.log(typeof artInFocus);
         console.log(artInFocus);
         artInFocus = artInFocus.toString();
-        e.srcElement.setAttribute("disabled", "");
-        e.srcElement.classList.add("btnDisabled");
         featureArt(artInFocus);
+        btnLeft.classList.remove("btnDisabled");
+        btnLeft.removeAttribute("disabled");
       }
       break;
     case 3:
@@ -67,8 +67,23 @@ const moveCarousel = (e, direction) => {
         featureArt(artInFocus);
         btnRight.classList.remove("btnDisabled");
         btnRight.removeAttribute("disabled");
+      } else if (direction == "next") {
+        artInFocus = parseInt(artInFocus) + 1;
+        artInFocus = artInFocus.toString();
+        featureArt(artInFocus);
+        btnLeft.classList.remove("btnDisabled");
+        btnLeft.removeAttribute("disabled");
       }
       break;
+    case 4:
+    if (direction == "prev") {
+        artInFocus = parseInt(artInFocus) - 1;
+        artInFocus = artInFocus.toString();
+        featureArt(artInFocus);
+        btnRight.classList.remove("btnDisabled");
+        btnRight.removeAttribute("disabled");
+    }
+    break;
   }
 };
 
