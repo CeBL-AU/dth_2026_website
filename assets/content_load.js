@@ -9,7 +9,9 @@ const file = "./pages/" + pageName + ".md";
 document.body.id = pageName;
 
 const content = document.getElementById("content");
-const charCount = document.getElementById("charCount");
+// Both character count elements 
+const navCharCount = document.getElementById("navCharCount");
+const bottomCharCount = document.getElementById("bottomCharCount");
 
 fetch(file)
   .then((response) => {
@@ -29,7 +31,9 @@ fetch(file)
       heading.remove();
     }
 
-    charCount.textContent = countCharacters(content.textContent) + " characters";
+    // Added navCharCount
+    navCharCount.textContent = countCharacters(content.textContent) + " characters";
+    bottomCharCount.textContent = countCharacters(content.textContent) + " characters";
   })
   .catch((error) => {
     content.textContent = "Could not load " + file + ": " + error.message;

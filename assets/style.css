@@ -253,3 +253,23 @@ main img {
   padding-left: 2em;
   text-indent: -2em;
 }
+
+
+/* Navbar layout to 3-column grid */
+#navBar {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+}
+
+/* Navlinks to the right side */
+#navBar nav ul {
+  justify-content: flex-end;
+}
+
+/* Center the character count */
+#navCharCount {
+  text-align: center;
+  margin: 0;
+}
+
